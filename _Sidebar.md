@@ -1,4 +1,4 @@
-## [Communications Home](https://github.com/HWO-GOMAP-Working-Groups/Science-Case-Simulation/wiki)
+## [Science Case Simulation Home](https://github.com/HWO-GOMAP-Working-Groups/Science-Case-Simulation/wiki)
 
 ### Meetings
 * [Astrometry SG](https://github.com/HWO-GOMAP-Working-Groups/Science-Case-Simulation/wiki/Astrometry-SG)
