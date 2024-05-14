@@ -19,6 +19,6 @@ Steering Committee:
 
 ## Sub-Groups
 * Astrometry
-* Exoplanet Yields
+* Exoplanet Yields - [repo](https://github.com/HWO-GOMAP-Working-Groups/Science-Case-Simulation-ESY)
 * UV Galaxy Evolution
 * Exoplanet Characterization
